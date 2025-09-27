@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us - Kanya Jewels</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 40px 20px;
+      background-color: #fff8f0;
+      color: #333;
+      text-align: center;
+    }
+    h1 {
+      color: #b8860b;
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      color: #8b4513;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #6a5acd;
+    }
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    textarea {
+      min-height: 100px;
+    }
+    .btn-submit {
+      background-color: #20b2aa;
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+      display: block;
+      margin: 0 auto;
+    }
+    .btn-submit:hover {
+      background-color: #1a908a;
+    }
+    .success-message {
+      color: green;
+      font-weight: bold;
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Contact Us</h1>
+  <h2>Kanya Jewels</h2>
+  
+  <form id="contactForm">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required />
+    
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Your email address" required />
+    
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    
+    <button type="submit" class="btn-submit">Send Message</button>
+  </form>
+
+  <div id="successMsg" class="success-message" style="display:none;">
+    Thank you for contacting us! We will get back to you shortly.
+  </div>
+
+  <button class="btn-submit" style="margin-top: 30px; background-color: #b8860b;" onclick="back()">Back to Home</button>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const successMsg = document.getElementById('successMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Simple validation (optional since required attribute is used)
+      if (form.name.value.trim() === '' || form.email.value.trim() === '' || form.message.value.trim() === '') {
+        alert('Please fill in all fields.');
+        return;
+      }
+
+      // Here you could add code to actually send the form data to a server
+
+      // Show success message and clear form
+      successMsg.style.display = 'block';
+      form.reset();
+    });
+  </script>
+  <script>
+  function back(){
+    window.location.href = "/back";
+  }
+  </script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+.main-container{
+    color:blue;
+    
+}
+.sec-container{
+    text-align:top;
+    color:rgb(206, 82, 103);
+}
+
+.img1{
+    height:250px;
+    width:300px;
+    margin-top: 50px;
+    margin-left:20px;
+    margin-right:20px;
+    border-radius:10px;
+}

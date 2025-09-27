@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kanya Jewels</title>
+  <link rel="stylesheet" href="index.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff8f0;
+      text-align: center;
+    }
+    .main-container {
+      padding: 40px 20px;
+    }
+    h1 {
+      color: #b8860b;
+      font-size: 36px;
+    }
+    h2 {
+      color: #8b4513;
+      font-size: 28px;
+    }
+    p {
+      font-size: 18px;
+      color: #333;
+      margin-bottom: 30px;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin: 40px auto;
+      max-width: 1200px;
+    }
+    .item {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 15px;
+      width: 250px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .item:hover {
+      transform: scale(1.05);
+    }
+    .item img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    .item-buttons {
+      margin-top: 10px;
+    }
+    .btn {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 14px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .btn-cart {
+      background-color: #ff6f61;
+      color: white;
+    }
+    .btn-cart:hover {
+      background-color: #e65c4f;
+    }
+    .btn-details {
+      background-color: #6a5acd;
+      color: white;
+    }
+    .btn-details:hover {
+      background-color: #5a4bb8;
+    }
+    .button-container {
+      margin-top: 40px;
+    }
+    .btn-nav {
+      background-color: #20b2aa;
+      color: white;
+    }
+    .btn-nav:hover {
+      background-color: #1a908a;
+    }
+  </style>
+</head>
+<body>
+    
+  <div class="main-container">
+    <h1>Welcome to the World of Jewellery</h1>
+    <h2>KANYA JEWELLERY</h2>
+    <p>Discover timeless elegance and designs that spark curiosity and captivate your heart.</p>
+    <img src="https://blogapi.perrian.com/wp-content/uploads/2022/03/5-Must-Have-Diamond-Jewellery-Pieces-You-Cant-Ignore.jpg" width="800" height="500" />
+  </div>
+
+  <div class="gallery">
+    <div class="item">
+      <img src="https://ratnalayajewels.com/wp-content/uploads/2023/07/DN-150-13.jpg" />
+      <div class="item-buttons">
+        <button class="btn btn-cart" onclick="addtocart()">Add to Cart</a></button>
+        <button class="btn btn-details" onclick="necklace()">View Details</button>
+      </div>
+    </div>
+    <div class="item">
+      <img src="https://assets.myntassets.com/w_412,q_30,dpr_3,fl_progressive,f_webp/assets/images/27544404/2024/11/16/eb202972-d2f0-4ec9-ba1a-6a49ee4684731731752550895-Rubans-Set-of-2-Gold-Plated-Kemp-Stone-Studded-Bangles-83173-1.jpg" />
+      <div class="item-buttons">
+        <button class="btn btn-cart" onclick="addtocart()">Add to Cart</a></button>
+        <button class="btn btn-details"   onclick="bangles()">View Details</button>
+      </div>
+    </div>
+    <div class="item">
+      <img src="https://homafy.com/wp-content/uploads/2022/09/Korean-Zircon-Ear-Cuff-With-Pearl-Tassel-Earrings.jpg" />
+      <div class="item-buttons">
+        <button class="btn btn-cart" onclick="addtocart()">Add to Cart</a></button>
+        <button class="btn btn-details" onclick="earing()" >View Details</button>
+      </div>
+    </div>
+    <div class="item">
+      <img src="https://truediamond.in/cdn/shop/products/YG1-362002.png?v=1755862262&width=600" />
+      <div class="item-buttons">
+        <button class="btn btn-cart" onclick="addtocart()">Add to Cart</a></button>
+        <button class="btn btn-details"    onclick="rings()">View Details</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="button-container">
+    <button class="btn btn-nav" onclick="aboutus()">About Us</a></button>
+    <button class="btn btn-nav" onclick="contact()">Contact</a></button>
+  </div>
+
+
+  <script>
+    function necklace(){
+      window.location.href="/necklace";
+    }
+
+    function bangles(){
+      window.location.href="/bangles";
+    }
+
+    function earing(){
+      window.location.href="/earing";
+    }
+
+    function rings(){
+      window.location.href="/rings";
+    }
+
+    function aboutus(){
+      window.location.href="/aboutus";
+    }
+
+    function contact(){
+      window.location.href="/contact";
+    }
+
+    function addtocart(){
+      window.location.href="/addtocart";
+    }
+
+    function addtocart(){
+      window.location.href="/addtocart";
+    }
+
+    function addtocart(){
+      window.location.href="/addtocart";
+    }
+
+    function addtocart(){
+      window.location.href="/addtocart";
+    }
+    
+  
+  </script>
+</body>
+</html>
